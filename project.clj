@@ -15,7 +15,7 @@
   :managed-dependencies [[org.clojure/clojure "1.12.8"]
                          [bidi "2.1.6"]
                          [commons-io "2.22.0"]
-                         [compojure "1.7.2"]
+                         [compojure "1.8.0"]
                          [org.openvoxproject/kitchensink "3.5.8"]
                          [prismatic/schema "1.4.2"]]
 
